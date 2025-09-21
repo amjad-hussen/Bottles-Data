@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "color": "Blue",
+    "capacity": "500ml",
+    "price": 20,
+    "img": "https://via.placeholder.com/100x150?text=Aquafina"
+  },
+  {
+    "id": 2,
+    "brand": "Mum",
+    "color": "Transparent",
+    "capacity": "1L",
+    "price": 30,
+    "img": "https://via.placeholder.com/100x150?text=Mum"
+  },
+  {
+    "id": 3,
+    "brand": "Fresh",
+    "color": "Green",
+    "capacity": "750ml",
+    "price": 25,
+    "img": "https://via.placeholder.com/100x150?text=Fresh"
+  },
+  {
+    "id": 4,
+    "brand": "Coca-Cola",
+    "color": "Red",
+    "capacity": "600ml",
+    "price": 40,
+    "img": "https://via.placeholder.com/100x150?text=CocaCola"
+  },
+  {
+    "id": 5,
+    "brand": "Kinley",
+    "color": "White",
+    "capacity": "1.5L",
+    "price": 35,
+    "img": "https://via.placeholder.com/100x150?text=Kinley"
+  }
+]
+
